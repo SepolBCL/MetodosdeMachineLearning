@@ -1,0 +1,24 @@
+# Requisitos do Projeto de Análise de Dados e Machine Learning
+# pip install -r requirements.txt
+# .venv/Scripts/python.exe -m pip install -r requirements.txt
+
+
+# --- Processamento e Manipulação de Dados ---
+pandas
+numpy
+
+# --- Visualização de Dados (EDA e Gráficos) ---
+matplotlib
+seaborn
+
+# --- Machine Learning (Classificação e Clustering) ---
+# Necessário para: Decision Trees, Random Forest, K-Means, Métricas (Accuracy, Silhouette)
+scikit-learn
+
+# --- Regras de Associação (Association Rules) ---
+# Necessário para: Algoritmo Apriori e association_rules (Notebook 3)
+mlxtend
+
+# --- Utilitários para Jupyter Notebooks ---
+ipykernel
+jupyter
